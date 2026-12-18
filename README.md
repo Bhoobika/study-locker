@@ -2,7 +2,8 @@
 
 Sign-up and sign-in with bcrypt-hashed passwords and a JWT in an HTTP-only cookie, and a list of study goals that only its owner can see.
 
-**Live app:** (https://study-locker-1.onrender.com)
+**Live app:** https://study-locker-1.onrender.com
+
 **GitHub Repository:** https://github.com/Bhoobika/study-locker
 
 **Built for:** Workora Full Stack Development, Task 6 (User Authentication & JWT)
@@ -11,18 +12,18 @@ Sign-up and sign-in with bcrypt-hashed passwords and a JWT in an HTTP-only cooki
 
 ## What it does
 
-- Create an account and sign in; passwords are stored only as bcrypt hashes
-- A signed JWT in an HTTP-only, SameSite cookie that ends after one hour
-- Protected routes: requireAuth checks the token before they run
-- Each person sees and changes only their own goals
-- Sign-in pauses after five wrong passwords; sign out, or delete your account
-- A Postman collection in postman/ that tests the whole flow
+- Create an account and sign in; passwords are stored only as bcrypt hashes.
+- A signed JWT in an HTTP-only, SameSite cookie that ends after one hour.
+- Protected routes: requireAuth checks the token before they run.
+- Each person sees and changes only their own goals.
+- Sign-in pauses after five wrong passwords; sign out, or delete your account.
+- A Postman collection in postman/ that tests the whole flow.
 
 ## Start it on your computer
 
 1. Install Node.js 22 or newer.
 2. In this folder, run `npm install`.
-3. Copy .env.example to .env and put a long random secret in it (the guide, Step 2).
+3. Copy `.env.example` to `.env` and put a long random secret in it (the guide, Step 2).
 4. Run `npm run dev` and open http://localhost:3000.
 5. To delete every account and goal, stop the server and run `npm run reset`.
 
@@ -44,9 +45,10 @@ Every error comes back as JSON: `{ "error": "what went wrong" }`.
 
 ## How I checked it
 
-- `npm run check` runs check-api.mjs against the running server (add a URL to test the live app).
-- WRITE ONE OR TWO LINES ON WHAT ELSE YOU TESTED BY HAND.
+- `npm run check` runs check-api.mjs against the running server. All 17 automated API checks passed.
+- Manually tested account registration, login, logout, goal creation and goal persistence after refreshing the page.
+- Tested the deployed application on Render to verify that registration and the main features work online.
 
 ## What this project taught me
 
-WRITE TWO OR THREE SENTENCES IN YOUR OWN WORDS: WHAT WAS NEW, WHAT WAS HARD, WHAT YOU WOULD DO NEXT.
+Through this project, I learned how to implement user authentication using bcrypt password hashing, JWTs and HTTP-only cookies. Understanding protected routes, handling incorrect login attempts and ensuring users can access only their own goals were some of the challenging parts. Next, I would like to connect the application to a database for reliable data storage and learn more about backend security.
