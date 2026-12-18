@@ -2,7 +2,8 @@
 
 Sign-up and sign-in with bcrypt-hashed passwords and a JWT in an HTTP-only cookie, and a list of study goals that only its owner can see.
 
-**Live app:** PASTE YOUR RENDER LINK HERE
+**Live app:** (https://study-locker-1.onrender.com)
+**GitHub Repository:** https://github.com/Bhoobika/study-locker
 
 **Built for:** Workora Full Stack Development, Task 6 (User Authentication & JWT)
 
